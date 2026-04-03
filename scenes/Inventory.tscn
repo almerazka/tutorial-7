@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://is7ewtouwuiw"]
+
+[ext_resource type="Script" uid="uid://dgidn1qu0ifar" path="res://scripts/InventorySystem.gd" id="1_kh8if"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=864536490]
+script = ExtResource("1_kh8if")
+
+[node name="InventoryBG" type="Panel" parent="." unique_id=111111111]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 288.0
+offset_bottom = 155.0
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1602289767]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 280.0
+offset_bottom = 140.0
+columns = 4
+
+[node name="TextureRect" type="TextureRect" parent="GridContainer" unique_id=849418861]
+modulate = Color(1, 1, 1, 0.3)
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="GridContainer" unique_id=1200510398]
+modulate = Color(1, 1, 1, 0.3)
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="GridContainer" unique_id=2145696312]
+modulate = Color(1, 1, 1, 0.3)
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+stretch_mode = 5
+
+[node name="TextureRect4" type="TextureRect" parent="GridContainer" unique_id=683413329]
+modulate = Color(1, 1, 1, 0.3)
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+stretch_mode = 5
+
+[node name="TextureRect5" type="TextureRect" parent="GridContainer" unique_id=754573206]
+modulate = Color(1, 1, 1, 0.3)
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+stretch_mode = 5
+
+[node name="TextureRect6" type="TextureRect" parent="GridContainer" unique_id=1602873562]
+modulate = Color(1, 1, 1, 0.3)
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+stretch_mode = 5
+
+[node name="TextureRect7" type="TextureRect" parent="GridContainer" unique_id=1594871789]
+modulate = Color(1, 1, 1, 0.3)
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+stretch_mode = 5
+
+[node name="TextureRect8" type="TextureRect" parent="GridContainer" unique_id=935421428]
+modulate = Color(1, 1, 1, 0.3)
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 2
+stretch_mode = 5

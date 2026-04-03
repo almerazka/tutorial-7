@@ -17,9 +17,9 @@ flip_faces = true
 size = Vector3(38, 10, 32)
 
 [node name="Hole" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1204569486]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.026705265, -3.4327593, 3.0059037)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.011812687, -3.4327593, 3.0059037)
 flip_faces = true
-size = Vector3(15, 12, 12)
+size = Vector3(14.970215, 12, 12)
 
 [node name="3" type="CSGBox3D" parent="." unique_id=859605355]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5.5, -1)

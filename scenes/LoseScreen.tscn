@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://pruvygv0xvjv"]
 
-[ext_resource type="FontFile" uid="uid://cti2o530qltna" path="res://assets/CookieCrisp-L36ly.ttf" id="1_5ma5d"]
+[ext_resource type="Script" path="res://scripts/LoseScreen.gd" id="1_lose"]
+[ext_resource type="FontFile" uid="uid://cti2o530qltna" path="res://assets/CookieCrisp-L36ly.ttf" id="2_font"]
 
 [node name="LoseScreen" type="ColorRect" unique_id=2079975986]
 anchors_preset = 15
@@ -9,13 +10,29 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.74, 0.074000016, 0.074000016, 1)
+script = ExtResource("1_lose")
 
-[node name="Label" type="Label" parent="." unique_id=120947818]
-layout_mode = 0
-offset_left = 278.0
-offset_top = 181.0
-offset_right = 901.0
-offset_bottom = 446.0
-theme_override_fonts/font = ExtResource("1_5ma5d")
-theme_override_font_sizes/font_size = 200
+[node name="CenterContainer" type="CenterContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+alignment = 1
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=120947818]
+theme_override_fonts/font = ExtResource("2_font")
+theme_override_font_sizes/font_size = 120
 text = "You Lose"
+horizontal_alignment = 1
+
+[node name="TryAgainButton" type="Button" parent="CenterContainer/VBoxContainer"]
+text = "Try Again"
+custom_minimum_size = Vector2(260, 60)
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/TryAgainButton" to="." method="_on_try_again_pressed"]
