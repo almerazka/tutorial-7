@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://danq2divjq1nq"]
+
+[ext_resource type="PackedScene" uid="uid://bjvvc4yryfqdq" path="res://scenes/Player.tscn" id="1_bwv4p"]
+[ext_resource type="PackedScene" uid="uid://cn88jo4txsk07" path="res://scenes/World1.tscn" id="2_odhdn"]
+[ext_resource type="PackedScene" uid="uid://dcouf5ebbfrlk" path="res://scenes/Lamp.tscn" id="3_dw26h"]
+[ext_resource type="PackedScene" uid="uid://druwpe3lb4f0m" path="res://scenes/TriggerArea.tscn" id="4_lrl65"]
+
+[node name="Level1" type="Node3D" unique_id=217474332]
+
+[node name="Player" parent="." unique_id=123328940 instance=ExtResource("1_bwv4p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2, 20)
+
+[node name="World1" parent="." unique_id=550191831 instance=ExtResource("2_odhdn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34506416, 0.22357607, 0.19432068)
+
+[node name="OmniLight1" type="OmniLight3D" parent="." unique_id=2044551746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8641014, 9.997551, -9.23364)
+omni_range = 52.751648
+
+[node name="Lamp" parent="." unique_id=1143425662 instance=ExtResource("3_dw26h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3, -35)
+
+[node name="Win" parent="." unique_id=198674695 instance=ExtResource("4_lrl65")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3, -35)
+sceneName = "WinScreen"
+
+[node name="Lose" parent="." unique_id=1464894315 instance=ExtResource("4_lrl65")]
+transform = Transform3D(-27, 0, 0, 0, -27, 0, 0, 0, -27, 0, -20, 3)
+sceneName = "LoseScreen"
+
+[node name="OmniLight2" type="OmniLight3D" parent="." unique_id=935343529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, -38)
+omni_range = 52.751648
