@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://65h4c0mrp6k7"]
 
 [ext_resource type="PackedScene" path="res://Scenes/Box.tscn" id="1"]
+[ext_resource type="Script" uid="uid://432kqsxgtfkg" path="res://scripts/Switch.gd" id="2_8rbpu"]
 [ext_resource type="PackedScene" uid="uid://bjvvc4yryfqdq" path="res://scenes/Player.tscn" id="2_vsvp5"]
 
 [sub_resource type="StandardMaterial3D" id="3"]
@@ -64,13 +65,15 @@ light_energy = 10.0
 omni_range = 50.0
 
 [node name="Switch" type="MeshInstance3D" parent="." unique_id=652733814]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 25.0375)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 24.797276)
 mesh = SubResource("4")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Switch" unique_id=2003094164]
+script = ExtResource("2_8rbpu")
+light = NodePath("../../OmniLight3D")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Switch/StaticBody3D" unique_id=1565556944]
 shape = SubResource("5")
 
 [node name="Player" parent="." unique_id=123328940 instance=ExtResource("2_vsvp5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11617112, 1.2866397, 0.029365689)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.7, 0.46)
